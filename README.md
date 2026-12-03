@@ -1,4 +1,4 @@
-## 👋 Hi, I'm shmily451
+## 👋 Hi, I'm zhou yixuan
 
 **Northwestern Polytechnical University** · Master Candidate  
 **西北工业大学** · 硕士在读

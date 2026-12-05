@@ -28,13 +28,14 @@ X. Pan, X. Chang, **Y. Zhou**, X. Xu, J. Yan — *Drones* **10**(2), 89, 2026 ·
 ### Currently / 近况
 
 - Extending trajectory prediction toward risk-aware decision making for low-altitude traffic
-- Embedded vision on Rockchip RK3588 — V4L2 / MPP / RKNN
+- Building **edgecam-rk** *(private)* — embedded vision on Rockchip RK3588: V4L2 / MPP / RKNN
 
 ### Selected Projects / 项目
 
 | Project | What it does | Stack |
 |---|---|---|
 | [forecast-workflow](https://github.com/shmily451/forecast-workflow) | Runnable time-series forecasting workflow: sliding-window construction, track-level splits, train/eval loop, baseline sweep and report | Python · PyTorch · NumPy |
+| **edgecam-rk** *(private)* | Event-triggered 1080p30 recording on RK3588 — zero frame loss over a 2-hour soak, hardware H.264, GOP-aligned ring buffer, frame-exact pre-roll export | C++17 · V4L2 · MPP |
 | [imx6ull-mini-smart-home](https://github.com/shmily451/imx6ull-mini-smart-home) | i.MX6ULL smart-home sensor node: kernel driver, JSON-RPC service split, Qt front end | C · Linux · Qt |
 
 ### Education / 教育背景

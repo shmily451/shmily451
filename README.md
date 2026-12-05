@@ -20,8 +20,7 @@ X. Pan, X. Chang, **Y. Zhou**, X. Xu, J. Yan — *Drones* **10**(2), 89, 2026 ·
 > 99.8% avoidance success in manned–unmanned shared airspace.
 
 [DOI: 10.3390/drones10020089](https://doi.org/10.3390/drones10020089) ·
-[Semantic Scholar](https://www.semanticscholar.org/paper/6b0a09bfd8ff04341c41c7b0febe8c4d1bc1a9b0) ·
-[NWPU Pure](https://pure.nwpu.edu.cn/zh/persons/jie-yan/)
+[Semantic Scholar](https://www.semanticscholar.org/paper/6b0a09bfd8ff04341c41c7b0febe8c4d1bc1a9b0)
 
 ---
 

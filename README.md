@@ -2,11 +2,10 @@
 
 **M.Eng candidate · Unmanned System Science & Technology · Northwestern Polytechnical University**
 
-I study **trajectory prediction and safe manned–unmanned collaboration** in shared low-altitude
-airspace, and build the **embedded Linux / edge-AI** systems that make such algorithms run on
-constrained hardware.
+I work on **embedded Linux and edge AI** — making sensors, codecs and neural networks cooperate on
+constrained devices — and study **aircraft trajectory prediction** for low-altitude air traffic.
 
-研究方向：飞行器轨迹预测、有人–无人协同安全、嵌入式 Linux 与端侧 AI 部署。
+方向：嵌入式 Linux 与端侧 AI 部署、飞行器轨迹预测。
 
 ---
 

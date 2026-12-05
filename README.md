@@ -25,7 +25,8 @@ X. Pan, X. Chang, **Y. Zhou**, X. Xu, J. Yan — *Drones* **10**(2), 89, 2026 ·
 
 ### Currently / 近况
 
-- Extending trajectory prediction toward risk-aware decision making for low-altitude traffic
+- **Model distillation** for aircraft trajectory prediction — transferring a large teacher into a
+  deployable lightweight student
 - Building **edgecam-rk** *(private)* — embedded vision on Rockchip RK3588: V4L2 / MPP / RKNN
 
 ### Selected Projects / 项目
